@@ -25,3 +25,5 @@ dbt_packages/
 *.swp
 .idea/
 .vscode/
+.user.yml
+
