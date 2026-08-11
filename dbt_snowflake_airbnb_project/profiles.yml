@@ -1,0 +1,13 @@
+dbt_snowflake_airbnb_project:
+  outputs:
+    dev:
+      account: ZELSDMF-AL74805
+      database: AIRBNB
+      password: Rushirajjagtap1@
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: RUSHIKESHJ
+      warehouse: COMPUTE_WH
+  target: dev

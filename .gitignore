@@ -1,0 +1,27 @@
+# Environment & Virtualenvs
+.venv/
+env/
+venv/
+*.env
+
+# Python & Build Artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# dbt Artifacts & Logs
+logs/
+target/
+dbt_packages/
+
+# System Files
+.DS_Store
+*.swp
+.idea/
+.vscode/
