@@ -19,5 +19,13 @@ clean-targets:
 
 models:
   dbt_snowflake_airbnb_project:
-    example:
-      +materialized: view
+    bronze:
+      +materialized: table
+      +schema: bronze
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
+    
